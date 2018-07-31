@@ -1,1 +1,3 @@
 Welcome to the https://github.com/Cristie/handbook[handbook] Wiki.
+
+https://guides.github.com/introduction/git-handbook/[Git Handbook]
